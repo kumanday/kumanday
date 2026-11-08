@@ -21,7 +21,7 @@ I also teach applied AI engineering to builders across Latin America.
 
 Captures native agent sessions and workspace changes, with evidence-linked assessments for investigating failures and comparing runs.
 
-[Code](https://github.com/trilogy-group/engineering-behavior-observatory) · [Project site](https://trilogy-group.github.io/engineering-behavior-observatory/)
+[Code](https://github.com/kumanday/engineering-behavior-observatory) · [Project site](https://kumanday.github.io/engineering-behavior-observatory/)
 
 ### OpenSymphony
 
@@ -45,7 +45,7 @@ Produces timestamped transcripts, subtitles, contact sheets, production plans, a
 
 Generates video through keyframe and frame-chaining workflows, with configurable local and cloud backends.
 
-[Code](https://github.com/trilogy-group/ttv-pipeline)
+[Code](https://github.com/kumanday/ttv-pipeline)
 
 <!-- portfolio:end -->
 
