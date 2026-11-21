@@ -2,12 +2,13 @@
 
 I build tools for AI-assisted engineering, agent evaluation, and media production.
 
-Founder of [Kumanday Intelligence](https://kumandayintelligence.com/)
-and VP of the [Trilogy AI Center of Excellence](https://ai-coe.trilogy.com/).
+Founder of [Kumanday Intelligence](https://kumandayintelligence.com/),
+[Parlina](https://parlina.ai),
+and the [Adaptive Systems Research Institute](https://adaptivesystems.institute/).
+
 I also teach applied AI engineering to builders across Latin America.
 
-[Website](https://kumandayintelligence.com/) ·
-[Writing](https://trilogyai.substack.com/) ·
+Writing: [Previous](https://trilogyai.substack.com/), [Current](https://blog.adaptivesystems.institute) ·
 [YouTube](https://www.youtube.com/@leonardo-gonzalez-technology) ·
 [LinkedIn](https://www.linkedin.com/in/leonardo-gonzalez-technology)
 
@@ -21,7 +22,7 @@ I also teach applied AI engineering to builders across Latin America.
 
 Captures native agent sessions and workspace changes, with evidence-linked assessments for investigating failures and comparing runs.
 
-[Code](https://github.com/kumanday/engineering-behavior-observatory) · [Project site](https://kumanday.github.io/engineering-behavior-observatory/)
+[Code](https://github.com/kumanday/engineering-behavior-observatory) · [Project site](https://ebo.kumanday.ai/)
 
 ### OpenSymphony
 
