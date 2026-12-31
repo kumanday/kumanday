@@ -55,6 +55,6 @@ Generates video through keyframe and frame-chaining workflows, with configurable
 I write and teach about coding agents, evaluation, retrieval,
 and practical AI workflows.
 
-Read [Adaptive Systems Research Institute blog](https://blog.adaptivesystems.institute/),
+Explore the [Adaptive Systems Research Institute](https://adaptivesystems.institute/) and [its blog](https://blog.adaptivesystems.institute/),
 watch my [technical videos](https://www.youtube.com/@leonardo-gonzalez-technology),
-or explore [Kumanday Intelligence](https://kumanday.ai) and the [Adaptive Systems Research Institute](https://adaptivesystems.institute/).
+or see [Kumanday Intelligence](https://kumanday.ai).
